@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- a small open pop-up book in the site's blue ink -->
+  <rect width="64" height="64" rx="14" fill="#ecebe7"/>
+  <g fill="none" stroke="#2b1fd6" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 18 L32 48"/>
+    <path d="M32 18 L13 25 L13 52 L32 48"/>
+    <path d="M32 18 L51 25 L51 52 L32 48"/>
+    <path d="M13 52 L32 56 L51 52" opacity="0.55"/>
+  </g>
+  <circle cx="22" cy="34" r="3" fill="#2b1fd6"/>
+</svg>
