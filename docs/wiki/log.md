@@ -2,6 +2,12 @@
 
 Meaningful changes are recorded newest-first. Git remains the source for exact diffs.
 
+## 2026-12-17 — Launch the pop-up book
+
+- Phone framing and caption fixes, a favicon, and a wording fix in the Cave music note. `unfold` was merged into `master`, and the site was deployed with Wrangler to the existing Worker and custom domains, replacing the comic version.
+- Verification: check 0 diagnostics, empty Vitest suite, build passed; phone-width pass in the in-app browser at 375×812. Post-deploy checks are recorded below.
+- Follow-ups: the archive URL for Cave; testing the Cave music on Safari and iOS; optional cleanup of the unused old Cave files.
+
 ## 2026-11-26 — Music and a spinning record in Cave
 
 - Entering Cave now plays Apple's 30-second preview of *Devil In a New Dress* at low volume, with a now-playing pill and a pause button; the turntable's record spins while it plays. Leaving fades it out, and a manual pause is respected.

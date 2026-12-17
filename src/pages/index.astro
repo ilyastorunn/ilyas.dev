@@ -16,6 +16,7 @@ const description = "İlyas Torun is an independent developer building thoughtfu
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#ecebe7" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>{title}</title>
     <!-- With JavaScript, go straight to the book's loading state instead of flashing the
          plain-HTML version; the script removes this again if WebGL is unavailable. -->
@@ -729,11 +730,18 @@ const description = "İlyas Torun is an independent developer building thoughtfu
     .wordmark {
       font-size: 32px;
     }
+    /* the arrows sit at mid-height, so the caption can use the full width */
     .stage.is-ready .caption {
-      padding: 0 84px 24px;
+      padding: 0 16px 20px;
     }
     .room-name {
       font-size: 40px;
+    }
+    .spot-list {
+      gap: 4px 14px;
+    }
+    .spot-list button {
+      font-size: 19px;
     }
     .room-mood {
       font-size: 19px;

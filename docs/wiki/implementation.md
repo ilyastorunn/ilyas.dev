@@ -1,5 +1,12 @@
 # Implementation status
 
+## 2026-12-17 — Phone pass and favicon before launch
+
+- Phones: the open room now fills the width (narrow `viewW` 1.35 + 0.3·open, was + 0.75). The caption uses the full width (arrows sit at mid-height), and room buttons are 19 px with tighter gaps, so Work's four buttons fit on one line. Checked at 375×812 for Work, About, Cave (with the now-playing pill), Contact and the Unscroll close-up: no horizontal overflow.
+- `public/favicon.svg` (a small open pop-up book in the site's ink) is linked from `<head>`, which ends the long-standing `/favicon.ico` 404.
+- The Cave music note now says the player is "in the top corner".
+- The owner chose to keep the unused old Cave component, scripts and full-size assets for now. The archive link is still pending, so the ARCHIVE box ships with its "Opening soon" note.
+
 ## 2026-11-26 — Cave plays a record (branch `unfold`, not deployed)
 
 - On entering Cave, *Devil In a New Dress* (Kanye West feat. Rick Ross) starts at low volume (0.35, faded in over 0.9 s), and the record on the turntable spins up to 33⅓ rpm. Leaving the room fades the music out and the record coasts to a stop; coming back resumes where it left off.

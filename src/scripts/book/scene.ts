@@ -449,7 +449,8 @@ export function createScene({ canvasHost, tex, reducedMotion, insets, onSpot }: 
     const freeH = Math.max(1, size.height - top - bottom);
     const viewH = 1.7 + 0.45 * e;
     const narrow = size.width < 640;
-    const viewW = (narrow ? 1.35 : 1.9) + (narrow ? 0.75 : 0.5) * e;
+    // on phones the open room fills the width; the folded page stacks may run off the sides
+    const viewW = (narrow ? 1.35 : 1.9) + (narrow ? 0.3 : 0.5) * e;
     camera.zoom = Math.min(freeH / viewH, size.width / viewW) * (1 + (narrow ? 2.1 : 2.6) * zm);
     camera.updateProjectionMatrix();
     // Pan (in screen pixels): centre the book in the free area, and when zoomed in, move the

@@ -123,7 +123,7 @@ export const SPOTS: Record<string, Record<string, Spot>> = {
       kicker: "now spinning",
       title: CAVE_SONG.title,
       tagline: CAVE_SONG.artist,
-      body: `From ${CAVE_SONG.album}. A 30-second preview plays while you're in the Cave; pause it any time from the player at the bottom.`,
+      body: `From ${CAVE_SONG.album}. A 30-second preview plays while you're in the Cave; pause it any time from the player in the top corner.`,
       links: [{ label: "Listen on Apple Music", href: CAVE_SONG.link }],
     },
     archive: {
