@@ -1,5 +1,10 @@
 # Implementation status
 
+## 2026-12-17 — Contact uses hello@ilyastorun.site
+
+- Cloudflare Email Routing on `ilyastorun.site` was already enabled (status ready, MX `route{1,2,3}.mx.cloudflare.net`), but it had no `hello@` rule. Rule `0ef67eb7b00f4eab810621854ca1b889` ("hello (site contact)", literal `to:hello@ilyastorun.site`, forwarding to the verified destination `ilyastorun.dev@gmail.com`) was created with `wrangler email routing rules create`.
+- The Contact postcard and the `email` note now show and link `hello@ilyastorun.site`, so the personal Gmail address no longer appears on the site. The other rules (`me@`, `unscroll@`, `tiktok1@`, `growth@postiz.`) were left unchanged.
+
 ## 2026-12-17 — Phone pass and favicon before launch
 
 - Phones: the open room now fills the width (narrow `viewW` 1.35 + 0.3·open, was + 0.75). The caption uses the full width (arrows sit at mid-height), and room buttons are 19 px with tighter gaps, so Work's four buttons fit on one line. Checked at 375×812 for Work, About, Cave (with the now-playing pill), Contact and the Unscroll close-up: no horizontal overflow.

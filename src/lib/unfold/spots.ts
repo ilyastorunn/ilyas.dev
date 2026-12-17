@@ -141,7 +141,7 @@ export const SPOTS: Record<string, Record<string, Spot>> = {
       title: "Say hello",
       tagline: "The inbox is always open.",
       body: "Projects, questions, collaborations, or just a nice app you found — send it over. Email is the easiest way to reach me.",
-      links: [{ label: "ilyastorun.dev@gmail.com", href: "mailto:ilyastorun.dev@gmail.com" }],
+      links: [{ label: "hello@ilyastorun.site", href: "mailto:hello@ilyastorun.site" }],
     },
     github: {
       label: "GitHub",

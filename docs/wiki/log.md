@@ -2,6 +2,11 @@
 
 Meaningful changes are recorded newest-first. Git remains the source for exact diffs.
 
+## 2026-12-17 — Real contact address
+
+- Added a Cloudflare Email Routing rule forwarding `hello@ilyastorun.site` to the owner's Gmail, and switched the Contact room to that address.
+- Verification: the rule is listed as enabled and MX records resolve to Cloudflare; the local check shows the postcard and a `mailto:hello@ilyastorun.site` link. Deploy and live check below. A real test email has not been sent.
+
 ## 2026-12-17 — Launch the pop-up book
 
 - Phone framing and caption fixes, a favicon, and a wording fix in the Cave music note. `unfold` was merged into `master`, and the site was deployed with Wrangler to the existing Worker and custom domains, replacing the comic version.

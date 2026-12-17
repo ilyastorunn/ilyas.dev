@@ -1,5 +1,6 @@
 // Contact — a small mail corner:
-//   left wall  – a big postcard addressed to İlyas's email, with a stamp and a postmark
+//   left wall  – a big postcard addressed to hello@ilyastorun.site (forwarded by Cloudflare
+//                Email Routing), with a stamp and a postmark
 //   right wall – a wall clock and a pinned paper tag for GitHub
 //   floor      – a rug and a paper plane that has just landed
 //   pop-ups    – a mailbox on a post with its flag up and letters sticking out, and a plant
@@ -64,7 +65,7 @@ export const contactRoom: Room = {
       s.line(...R(x + w * 0.57, ly), ...R(x + w - 0.03, ly), { w: 1, alpha: 0.6 });
     }
     s.text("to: İlyas Torun", ...R(x + w * 0.76, y + 0.175), 0.024, { weight: 700, rotate: a });
-    s.text("ilyastorun.dev@gmail.com", ...R(x + w * 0.76, y + 0.23), 0.02, { weight: 700, rotate: a });
+    s.text("hello@ilyastorun.site", ...R(x + w * 0.76, y + 0.23), 0.022, { weight: 700, rotate: a });
     // pin
     s.blob(...R(x + w / 2, y + 0.012), 0.009, 0.009, tint(C.stamp), { w: 1.4 });
     s.mark("email", card);
