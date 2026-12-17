@@ -5,7 +5,7 @@ Meaningful changes are recorded newest-first. Git remains the source for exact d
 ## 2026-12-17 — Real contact address
 
 - Added a Cloudflare Email Routing rule forwarding `hello@ilyastorun.site` to the owner's Gmail, and switched the Contact room to that address.
-- Verification: the rule is listed as enabled and MX records resolve to Cloudflare; the local check shows the postcard and a `mailto:hello@ilyastorun.site` link. Deploy and live check below. A real test email has not been sent.
+- Verification: the rule is listed as enabled and MX records resolve to Cloudflare; the local check shows the postcard and a `mailto:hello@ilyastorun.site` link. Deployed Worker version `a1ece5fe-b42d-4574-a93f-f2eebec94fc2`; the live HTML contains `hello@ilyastorun.site` and no Gmail address. A real test email has not been sent.
 
 ## 2026-12-17 — Launch the pop-up book
 
